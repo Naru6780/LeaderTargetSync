@@ -10,19 +10,7 @@ public sealed class Configuration : IPluginConfiguration
 
     public bool Enabled { get; set; }
 
-    public string LeaderName { get; set; } = string.Empty;
-
-    public int LeaderSlot { get; set; }
-
-    public bool UsePartyLeaderWhenUnset { get; set; } = true;
-
-    public bool ClearWhenLeaderHasNoTarget { get; set; } = true;
-
-    public bool BattleTargetsOnly { get; set; } = true;
-
-    public bool IgnoreDeadTargets { get; set; } = true;
-
-    public int UpdateIntervalMs { get; set; } = 100;
+    public int UpdateIntervalMs { get; set; } = 50;
 
     [NonSerialized]
     private IDalamudPluginInterface? pluginInterface;

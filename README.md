@@ -1,13 +1,12 @@
 # Leader Target Sync
 
-A tiny Dalamud plugin that mirrors a configured party leader's target onto this character.
+A tiny Dalamud plugin that repeatedly assists the party leader.
 
-It is intended for follower clients: when the leader targets a valid battle target, the follower targets the same object. When the leader has no valid battle target, the follower clears its target.
+It is intended for follower clients: when enabled, it repeatedly sets your target to the current target of the party leader.
 
 ## Commands
 
 ```text
-/ltsync leader Artemis Potato
 /ltsync on
 /ltsync status
 ```
@@ -16,10 +15,6 @@ Useful options:
 
 ```text
 /ltsync off
-/ltsync slot 1
-/ltsync clear on
-/ltsync battleonly on
-/ltsync dead on
 /ltsync interval 100
 ```
 
